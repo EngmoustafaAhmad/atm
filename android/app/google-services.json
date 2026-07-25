@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088065483756",
+    "project_id": "atmbank-6ad77",
+    "storage_bucket": "atmbank-6ad77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088065483756:android:997c4860d3ca9a72c046c9",
+        "android_client_info": {
+          "package_name": "com.example.atm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhqzgyQy5BrwRutgmeZ5eNhPH33IJJqaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
